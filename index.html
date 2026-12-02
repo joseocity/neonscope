@@ -140,7 +140,7 @@ td b { font-family: var(--h); font-size: 18px; letter-spacing: .08em; font-weigh
 .season .count b { color: var(--txt); font-weight: 400; }
 .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 9.5px; letter-spacing: .3em; color: var(--dim); }
 .legend i { display: inline-block; width: 8px; height: 8px; margin-right: 8px; vertical-align: middle; }
-.inv { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 26px; }
+.inv { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin-top: 26px; }
 .slot { position: relative; aspect-ratio: 3 / 4; border: 1px solid var(--rc); background: #0b0b0d; overflow: hidden; cursor: pointer; transition: transform .25s, box-shadow .25s; }
 .slot:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -18px var(--rc); }
 .slot img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 30% 40%; transform: scale(1.35); transition: transform .5s; filter: saturate(1.05); }
@@ -336,7 +336,7 @@ footer .big:hover { -webkit-text-stroke-color: var(--red); }
         <tr><td>Propuesta · rack</td><td><i class="y"></i></td><td class="pro"><i class="y"></i></td></tr>
         <tr><td>Ficha · tonalidad · BPM</td><td><i class="y"></i></td><td class="pro"><i class="y"></i></td></tr>
         <tr><td>Acordes · grados</td><td><i class="n"></i></td><td class="pro"><i class="y"></i></td></tr>
-        <tr><td>Skins</td><td><b>3</b></td><td class="pro"><b>18</b></td></tr>
+        <tr><td>Skins</td><td><b>6</b></td><td class="pro"><b>21</b></td></tr>
         <tr><td>Probar skins 30 s</td><td><i class="y"></i></td><td class="pro"><i class="y"></i></td></tr>
         <tr><td>Referencias</td><td><b>1</b></td><td class="pro"><b>4</b></td></tr>
         <tr><td>Fotos de mezcla</td><td><i class="n"></i></td><td class="pro"><i class="y"></i></td></tr>
@@ -384,7 +384,7 @@ footer .big:hover { -webkit-text-stroke-color: var(--red); }
   <div class="tag reveal">03</div>
   <h2 class="reveal" data-decode>SKINS</h2>
   <div class="season reveal">
-    <div class="count">TEMPORADA <b>01</b> · <b>18</b> UNIVERSOS · <b>3</b> INCLUIDOS</div>
+    <div class="count">TEMPORADA <b>01</b> · <b>21</b> UNIVERSOS · <b>6</b> INCLUIDOS</div>
     <div class="legend"><span><i style="background:var(--r0)"></i>COMÚN</span><span><i style="background:var(--r1)"></i>RARO</span><span><i style="background:var(--r2)"></i>ÉPICO</span><span><i style="background:var(--r3)"></i>LEGENDARIO</span><span><i style="background:var(--r4)"></i>MÍTICO</span></div>
   </div>
   <div class="frame wipe reveal"><span class="k a"></span><span class="k b"></span><span class="k c"></span><span class="k d"></span>
@@ -403,7 +403,7 @@ footer .big:hover { -webkit-text-stroke-color: var(--red); }
   <div class="buy">
     <div class="left reveal">
       <h3 data-decode>NEONSCOPE<br><em>PRO</em></h3>
-      <ul><li>18 skins · temporadas nuevas</li><li>4 referencias · fotos de mezcla</li><li>True peak · LRA · metas</li><li>Lab · informe PDF</li><li>Pago único · código al instante</li></ul>
+      <ul><li>21 skins · temporadas nuevas</li><li>4 referencias · fotos de mezcla</li><li>True peak · LRA · metas</li><li>Lab · informe PDF</li><li>Pago único · código al instante</li></ul>
     </div>
     <div class="panel reveal">
       <span class="k a"></span><span class="k d"></span>
@@ -496,12 +496,13 @@ const BOVEDA = "24f838"; // primeros 6 de SHA-256 de la clave (la clave no está
 // =====================================================================
 
 const SKINS = [
-  ["SIGILO", 0, 0, "Ni el algoritmo te ve venir."], ["NOCTÁMBULO", 2, 0, "Llueve en el máster."], ["ÓPTICO", 1, 0, "Mírala fijo. Ella también."],
-  ["TINTA '33", 3, 1, "Sin samples. Todo a mano."], ["LEYENDA", 2, 1, "Peligroso mezclar solo. Lleva referencia."], ["SALA SEGURA", 2, 1, "Guarda antes del drop."],
-  ["VISOR", 2, 1, "Escudo al 100. Graves al 0."], ["CHATARRA", 1, 1, "Ruido rosa. Manos negras."], ["TORMENTA", 4, 1, "El círculo se cierra. Tu mezcla no."],
-  ["PÍXEL TRISTE", 3, 1, "Te llena de compresión."], ["VICIO", 3, 1, "Cinco estrellas de búsqueda. Cero de mastering."], ["SUBSUELO", 2, 1, "Bajo tierra suena mejor."],
-  ["LADRÓN", 4, 1, "Te robamos el corazón. Y el low-end."], ["NIEBLA", 1, 1, "La radio hace ruido por algo."], ["ANDROIDE", 2, 1, "Gloria al low-end."],
-  ["LLAMADA PERDIDA", 1, 1, "¿Te gusta clipear a otras personas?"], ["PRUEBA 19", 1, 1, "El pastel es mentira. La fase no."], ["RADIO PIRATA", 3, 1, "Graffiti en la banda de 2 kHz."]];
+  ["STEALTH", 0, 0], ["NIGHT OWL", 2, 0], ["OPTIC", 1, 0],
+  ["LAST MIX STANDING", 2, 0], ["RUBBER HOSE '33", 3, 0], ["BLOCK PARTY", 1, 0],
+  ["THIRD PARTY", 2, 1], ["DIG DEEPER", 1, 1], ["FIVE STARS", 3, 1],
+  ["SOUL SEARCHING", 3, 1], ["LINE CLEAR", 1, 1], ["FINAL STOCK", 2, 1],
+  ["STRIKE A POSE", 4, 1], ["YELLOW PAGES", 1, 1], ["INFINITE TAKES", 3, 1],
+  ["BREAK ROOM", 0, 1], ["SWEET QUEST", 2, 1], ["OPENING THEME", 2, 1],
+  ["DON'T LOOK BACK", 1, 1], ["POWER LEVEL", 4, 1], ["LOW END LEGEND", 3, 1]];
 const RAR = ["COMÚN", "RARO", "ÉPICO", "LEGENDARIO", "MÍTICO"], RC = ["var(--r0)", "var(--r1)", "var(--r2)", "var(--r3)", "var(--r4)"];
 
 const $ = (s) => document.querySelector(s);
@@ -534,17 +535,17 @@ addEventListener("scroll", () => {
 function slot(s, i, ghost) {
   const el = document.createElement("div");
   if (ghost) { el.className = "slot ghost"; el.innerHTML = "<b>?</b><small>PRONTO</small>"; return el; }
-  const [name, r, pro, flavor] = s;
+  const [name, r, pro] = s;
   el.className = "slot" + (pro ? "" : " free"); el.style.setProperty("--rc", RC[r]);
   const n = String(i + 1).padStart(2, "0");
   el.innerHTML = `<img src="img/skins/${n}.jpg" alt="${name}" loading="lazy"><span class="pro">${pro ? "PRO" : "INCLUIDA"}</span>
-    <div class="meta"><small>${n} · ${RAR[r]}</small><b>${name}</b><span>${flavor}</span></div><i class="bar"></i>`;
+    <div class="meta"><small>${n} · ${RAR[r]}</small><b>${name}</b></div><i class="bar"></i>`;
   el.addEventListener("click", () => { $("#lbImg").src = `img/skins/${n}.jpg`; $("#lbName").textContent = name;
-    $("#lbMeta").textContent = `${n} / 18 · ${RAR[r]} · ${pro ? "PRO" : "INCLUIDA"} · ${flavor}`; $("#lightbox").classList.add("on"); });
+    $("#lbMeta").textContent = `${n} / ${SKINS.length} · ${RAR[r]} · ${pro ? "PRO" : "INCLUIDA"}`; $("#lightbox").classList.add("on"); });
   return el;
 }
 SKINS.forEach((s, i) => $("#inv").appendChild(slot(s, i)));
-for (let i = 0; i < 6; i++) $("#inv2").appendChild(slot(null, i, true));
+for (let i = 0; i < 7; i++) $("#inv2").appendChild(slot(null, i, true));
 $("#lightbox").addEventListener("click", () => $("#lightbox").classList.remove("on"));
 
 // ---------- textos que se decodifican y cosas que cargan al bajar
